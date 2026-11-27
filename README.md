@@ -1,28 +1,105 @@
-![MasterHead](https://1.bp.blogspot.com/-7A4WynwLsMw/XbBpCXG8fHI/AAAAAAAAMt4/uOa1bpLskYgrwGbllhSu2SDj_Mig8SXJQCLcBGAsYHQ/s1600/2000_600px.gif)
-<h1 align="center">Hi 👋, I'm Shruti Sharma</h1>
-<h3 align="center">A passionate to learn about android development and ECE Undergrad from India. .</h3>
-<img align="right" alt="Coding" width="400" src="[https://cdn.dribbble.com/users/](https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif)">
-  
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=48shruti&label=Profile%20views&color=0e75b6&style=flat" alt="48shruti" /> </p>
+# 👋 Hi, I'm Shruti Sharma
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=48shruti" alt="48shruti" /></a> </p>
-
-- 🌱 I’m currently learning **Android development**
-
-- 💬 Ask me about **android development**
-
-- 📫 How to reach me **shrutisharma86048@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/shruti-sharma-861712227" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/shruti-sharma-861712227" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Android+Developer;Python+%7C+Data+Science+%7C+Machine+Learning;Deep+Learning+%7C+Transformers;Exploring+RAG+%26+Agentic+AI;Building+Intelligent+Applications!" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=48shruti&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=48shruti&show_icons=true&locale=en&layout=compact" alt="48shruti" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=48shruti&show_icons=true&locale=en" alt="48shruti" /></p>
+## 🚀 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=48shruti&" alt="48shruti" /></p>
+I'm a developer passionate about building mobile applications and exploring Artificial Intelligence, Machine Learning, and intelligent systems.
+
+- 💻 Android Developer at **O7 Solutions**
+- 📱 Android Development with Kotlin, Java, XML and Jetpack Compose
+- 🐍 Exploring Python, Data Science and Machine Learning
+- 🧠 Learning Deep Learning, Neural Networks and Transformers
+- 🔎 Exploring Retrieval-Augmented Generation (RAG)
+- 🤖 Interested in Agentic AI and AI-powered applications
+- 📊 Interested in data analysis, visualization and intelligent automation
+- 🌱 Always learning, experimenting and building new skills
+
+---
+
+## 🧠 AI & Data Science Technologies
+
+| Domain | Technologies & Concepts |
+|---|---|
+| Programming | Python, SQL, Java, Kotlin |
+| Data Science | NumPy, Pandas, Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn, Regression, Classification, Clustering |
+| Deep Learning | Neural Networks, CNN, RNN |
+| Transformers | Attention, BERT, GPT, Hugging Face |
+| Generative AI | LLMs, Prompt Engineering |
+| RAG | Embeddings, Vector Databases, Semantic Search, Retrieval |
+| Agentic AI | AI Agents, Tool Calling, Multi-Agent Workflows |
+| Data Analytics | Power BI, Tableau, Data Visualization |
+| Android Development | Android Studio, Jetpack Compose, XML |
+| Backend & APIs | Firebase, REST APIs, Retrofit |
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,kotlin,androidstudio,android,tensorflow,pytorch,sklearn,opencv,mysql,mongodb,firebase,git,github,vscode" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Deep%20Learning-Neural%20Networks-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Transformers-Hugging%20Face-yellow?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Generative%20AI-LLMs-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Agentic%20AI-AI%20Agents-orange?style=for-the-badge" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=48shruti&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=48shruti&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=48shruti&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=48shruti&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+---
+
+## 🌐 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shruti-sharma-861712227/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:shrutisharma86048@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/48shruti">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>✨ Building Intelligent Solutions | Exploring AI | Creating Impact ✨</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
