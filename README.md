@@ -72,14 +72,6 @@ I'm a developer passionate about building mobile applications and exploring Arti
 
 ---
 
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=48shruti&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
----
-
 ## 🌐 Let's Connect
 
 <p align="center">
