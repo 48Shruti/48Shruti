@@ -14,7 +14,7 @@
 
 I'm a developer passionate about building mobile applications and exploring Artificial Intelligence, Machine Learning, and intelligent systems.
 
-- 💻 Android Developer at **O7 Solutions**
+- 💻 Android Developer
 - 📱 Android Development with Kotlin, Java, XML and Jetpack Compose
 - 🐍 Exploring Python, Data Science and Machine Learning
 - 🧠 Learning Deep Learning, Neural Networks and Transformers
